@@ -7,8 +7,11 @@
 ![CVSS](https://img.shields.io/badge/CVSS-9.8-critical?style=for-the-badge)
 ![Affected](https://img.shields.io/badge/Affected-%3C%3D%206.3.3-orange?style=for-the-badge)
 ![Fixed](https://img.shields.io/badge/Fixed-6.3.4-success?style=for-the-badge)
+[![Telegram Channel](https://img.shields.io/badge/Telegram_Channel-@ratploit-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ratploit)
 
 > A clean, standalone proof of concept for **GHSA-ppcf-545x-q33p**, a critical pre-auth RCE in Adminer caused by a NUL byte in the PDO PostgreSQL database name combined with libpq option injection.
+
+> 📢 **For this and similar vulnerability exploits, join my Telegram channel:** [**@ratploit**](https://t.me/ratploit)
 
 ---
 
@@ -30,6 +33,7 @@
 - [Detection and IoCs](#-detection-and-iocs)
 - [Remediation](#-remediation)
 - [References and Credits](#-references-and-credits)
+- [Stay Updated](#-stay-updated)
 - [Disclaimer](#-disclaimer)
 
 ---
@@ -406,6 +410,18 @@ The fix rejects NUL bytes in `PdoDb::dsn()`:
 
 ---
 
+## 📢 Stay Updated
+
+Enjoying this PoC? I publish proof-of-concept exploits, mass exploits, and CVE tracking for newly released vulnerabilities.
+
+**👉 Join my Telegram channel for this and similar exploits: [@ratploit](https://t.me/ratploit)**
+
+[![Telegram Channel](https://img.shields.io/badge/Telegram_Channel-@ratploit-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ratploit)
+
+* Personal Telegram: [@uxmeix](https://t.me/uxmeix)
+
+---
+
 ## 🔗 References and Credits
 
 - [GitHub Advisory — GHSA-ppcf-545x-q33p](https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p)
@@ -424,5 +440,8 @@ This proof of concept is provided for **authorized security testing and educatio
 <div align="center">
 
 **⭐ If this PoC helped you, consider giving the repository a star!**
+
+
+📢 **More exploits & PoCs on Telegram: [@ratploit](https://t.me/ratploit)**
 
 </div>
